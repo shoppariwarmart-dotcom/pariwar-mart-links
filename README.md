@@ -26,7 +26,7 @@ Only after the site is published, run:
 
 ```bash
 python -m pip install -r requirements.txt
-python generate_qr.py "https://YOUR-GITHUB-USERNAME.github.io/pariwar-mart-links/"
+python generate_qr.py "https://github.com/shoppariwarmart-dotcom/pariwar-mart-links.git"
 ```
 
 This creates:
